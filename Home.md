@@ -1,13 +1,13 @@
 # 💼 Capstone Wiki 
 
 
-## 🎛️ Internal Wiki
+## 🎛️ Internal Wiki 
 
 - #### 💡 Project Overview
 
-   - #### 🔥 Project Description + Goals 
+   - #### 🔥 Project Outline 
 
-   - #### 🌵 Team Organization
+   - #### [🌵 Team Organization](https://github.com/t06-capstone/wiki/wiki/Team-Organization)
 
 - #### 💼 Prioritized Requirements
 

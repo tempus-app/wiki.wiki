@@ -1,5 +1,8 @@
 # 🗺️ Project Outline 
 
+### 💫 Project Description 
+- 
+
 ### 😀 Team Members and Roles
 - 
 

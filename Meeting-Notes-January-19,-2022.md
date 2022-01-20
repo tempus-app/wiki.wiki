@@ -19,7 +19,7 @@ January 19, 2022 at 5:30 PM
 - Plan Requirements Engineering
 - Finalize Group and planning meetings 
 
-##📓 Discussion Topics
+## 📓 Discussion Topics
 - Plan for client meeting 
 - Architecture
 - General planning for development and discussion

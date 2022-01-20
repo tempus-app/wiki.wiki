@@ -5,7 +5,7 @@
 
 - #### 💡 Project Overview
 
-   - #### 🔥 Project Outline 
+   - #### [🔥 Project Outline](https://github.com/t06-capstone/wiki/wiki/Project-Outline) 
 
    - #### [🌵 Team Organization](https://github.com/t06-capstone/wiki/wiki/Team-Organization)
 

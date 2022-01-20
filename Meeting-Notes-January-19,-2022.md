@@ -1,8 +1,8 @@
-## Date
+## 🗓️ Date
 January 19, 2022 at 5:30 PM
-## Duration
+## ⏰ Duration
 1 hour
-## Participants
+## 😀 Participants
 
 | Member Name  | Is Present |
 | :----------- | :--------: |
@@ -13,19 +13,19 @@ January 19, 2022 at 5:30 PM
 | Ruwani De Alwis|     ✔      |
 | Georges Chamoun |     ✔      |
 
-## Goals
+## 🎯 Goals
 - Decide Wiki location
 - Decide Architecture 
 - Plan Requirements Engineering
 - Finalize Group and planning meetings 
 
-## Discussion Topics
+##📓 Discussion Topics
 - Plan for client meeting 
 - Architecture
 - General planning for development and discussion
 - Issue and Story points planning
 
-## Action Items
+## 🎥 Action Items
 - Look at competitors and their apps 
   - Ask clients about domain
 - Gather features and requirements with client on Friday 
@@ -34,7 +34,7 @@ January 19, 2022 at 5:30 PM
 - Use github projects for stories/issues for now
 - Ruwani will make a calendar for meetings
 
-## Decisions
+## 💭 Decisions
 - Sprint 
   - Every 2 week general sprint planning and review meeting Friday at 4pm
   - Weekly Thursday meeting with client at 4:00pm - 4:45

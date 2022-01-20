@@ -13,7 +13,7 @@
 
 - #### 🏎️ Project Roadmap (Timeline, Deliverables) 
 
-- #### 🗓️ Meeting Notes
+- #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 
 
 ## 💻 Software

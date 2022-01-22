@@ -4,8 +4,14 @@
 - 
 
 ### 😀 Team Members and Roles
-- 
-
+| Member Name                                  | Project Manager | UI/UX Designer | QA | Architect (TBD) | DevOps | Developer |Requirements Manager |
+| :------------------------------------------- | :-------------: | :--------------: | :--------: | :-------: | :-----------: | :------------: | :------------: |
+| Gabriel Granata |       ✔         |                 |    ✔       |          |              |       ✔        |
+| Aman Riat  |                 |        ✔         |    ✔       |           |       ✔        |       ✔        |
+| Afrah Ali |                 |        ✔         |     ✔      |           |        ✔ (Lead)      |       ✔        |
+| Mustafa Ali |                 |                 |     ✔      |     ✔      |       ✔        |       ✔        |   ✔
+| Ruwani De Alwis |                 |        ✔         |     ✔      |     ✔      |               |       ✔        |
+| Georges Chamoun |                 |                 |      ✔     |     ✔      |               |       ✔        |      ✔
 ### 🎯 Objectives
 - 
 

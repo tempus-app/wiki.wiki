@@ -28,5 +28,5 @@ January 22, 2022 at 4:15 PM
 - Modelling
 
 
-- Version 1 of Domain
+- Version 1 of Domain Concept Map
 ![Domain Concept Map V1](https://github.com/t06-capstone/wiki/blob/main/Images/Domain%20Concept%20Maps/Domain%20Concept%20Map.png)

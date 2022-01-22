@@ -1,5 +1,7 @@
 # 💼 Capstone Wiki 
 
+All documentation related to the development of our capstone project. 
+The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/server)
 
 ## 🎛️ Internal Wiki 
 

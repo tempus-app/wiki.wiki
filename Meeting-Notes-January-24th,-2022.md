@@ -30,6 +30,7 @@ January 24th, 2022 at 5:45 PM
 4. Convert Draft Requirements into Formalized Requirements by Next Wednesday meeting
 5. Afrah (Ruwani will help) to work on presentation to present 
 6. Ruwani to change everything to official team name (tempus)
+7. Group will be go over product roadmap together next Wednesday meeting 
 
 ## 💭 Decisions
 - Team name decided: Tempus

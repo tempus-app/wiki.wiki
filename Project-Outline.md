@@ -1,7 +1,8 @@
 # 🗺️ Project Outline 
 
 ### 💫 Project Description 
-- 
+
+Tempus is a Hire to Retire Resource onboarding and timesheet tracking web application. Resources are onboarded with their resumes in order to be matched to projects with potential clients. Clients can set up projects on Tempus to set billable hours and budget their work. Resources can track their hours, and projects that require supervisor approval can be tracked as well. 
 
 ### 😀 Team Members and Roles
 | Member Name                                  | Project Manager | UI/UX Designer | QA | Architect (TBD) | DevOps | Developer |Requirements Manager |

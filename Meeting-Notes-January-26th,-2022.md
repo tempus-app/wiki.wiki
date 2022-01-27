@@ -15,22 +15,24 @@ January 26th, 2022 at 5:35 PM
 | Georges Chamoun |     ✔      |
 
 ## 🎯 Goals
-- Go over Domain Understanding
-- Go over and Complete Project Outline
+- Go over Product roadmap and features
+- Go over final SRS
 
 ## 📓 Discussion Topics
-- Discuss domain understanding and quirks (organization)
-- Discuss major stakeholders of the project and their goals
-- Draft up Requirements Document
+- Discuss final requirements and clarifications needed
+- Discuss project phase distribution
+- Discuss project architecture and tools
+  - Back-end: Spring, .NET, **NestJS**
+  - Internal API: **GraphQL**, REST
+  - Front-end: **Angular**, React, Flutter
+  - Architecture: microservices vs mono
+  - Design: DDD  
 
 ## 🎥 Action Items
-1. Gabe to fill in project Description
-2. Research architecture for next meeting (repo structure, how to divide up project)
-3. Look into deploying, pipelines, cloud storage
-4. Convert Draft Requirements into Formalized Requirements by Next Wednesday meeting
-5. Afrah (Ruwani will help) to work on presentation to present 
-6. Ruwani to change everything to official team name (tempus)
-7. Group will be go over product roadmap together next Wednesday meeting 
+1. Add clarification questions the presentation
+2. Finish presentation
+3. Send final SRS to CAL & Associates
+4. Look into UML package, class diagrams
 
 ## 💭 Decisions
-- Team name decided: Tempus
+- Stack decided: NestJS, Angular, GraphQL

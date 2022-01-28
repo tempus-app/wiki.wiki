@@ -13,7 +13,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### 💼 Prioritized Requirements
 
-- #### 🏎️ Project Roadmap (Timeline, Deliverables) 
+- #### 🏎️ [Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/wiki/wiki/Project-Roadmap) 
 
 - #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 

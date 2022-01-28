@@ -7,7 +7,7 @@
   - Weekly Checkin in Wednesday (Standup) 
 ## 🧰 Tools
   - Documentation to be held on Wiki
-  - Github Projects to track sprints 
+  - ClickUp to track sprints 
 ## 🔨 Roles
 
 | Member Name                                  | Project Manager | UI/UX Designer | QA | Architect (TBD) | DevOps | Developer |Requirements Manager |

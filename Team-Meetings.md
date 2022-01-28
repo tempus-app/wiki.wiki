@@ -9,7 +9,7 @@
 | Jan 24th 2022 | ✏️ Planning                  | [🔗](https://github.com/t06-capstone/wiki/wiki/Meeting-Notes-January-24th,-2022)
 | Jan 26th 2022 | ✏️ Planning                  | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-January-26th,-2022)
 | Jan 27th 2022 | 💼 Client                    | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-January-27th,-2022)
-| Filler        | ✅ Checkin                   | 🔗
+| Jan 28th 2022 | ✅ Checkin                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes,-January-28,-2022)
 | Filler        | 🎯 Spring Review + Planning  | 🔗
 
 

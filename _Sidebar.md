@@ -15,6 +15,7 @@
 
 - #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 
+- #### [Meeting Notes Template](https://github.com/tempus-app/wiki/wiki/Meetings-Note-Template)
 
 ## 💻 Software
 

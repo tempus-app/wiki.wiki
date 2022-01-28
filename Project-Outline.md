@@ -37,13 +37,28 @@ Projects and resources are at the heart of the application. Tempus provides an a
 
 
 ### 🏠 Anticipated Architecture 
-- 
+- The server will be built with [NestJS framework](https://nestjs.com/)
+- The frontend will be built with [Angular](https://angular.io/)
+- The design and implementation will follow the DDD(domain-driven design) pattern 
+- Deployment
+  - TBD but the Azure platform will most likely be used to deploy the app
+- Database
+  - TBD but a sql based database is preferred 
 
 ### 🔦 Anticipated Risks
-- 
+- Resume Parsing
+  - Many solutions exist but they are paid
+  - We have to research/determine if an open source solution can work for our needs or we build our own kind
+
 
 ### ⚖️ Legal and social Issues
-- 
+- Resumes may contain photos so it is vital to not store any photos of candidates 
+- The retention period of an employee is sensitive information so the database must be properly secure 
+- Timesheet tracking and profile creation can easily be manipulated through targeted attacks
+  - To combat this sign up should be limited and a single person should not be able to create 1000s of accounts to overload the system
+  - MFA must be used with accounts to limit hacking and manipulation of accounts 
+
 
 ### 🛣️ Initial Plan for First Release
-- 
+- The initial MVP will be released by the end of March which will include the full onboarding application and some of the timesheet
+  - A more detailed plan can be found in the project roadmap 

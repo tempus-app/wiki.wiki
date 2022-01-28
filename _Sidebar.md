@@ -9,9 +9,9 @@
 
    - #### [🌵 Team Organization](https://github.com/t06-capstone/wiki/wiki/Team-Organization)
 
-- #### 💼 Prioritized Requirements
+- #### [💼 Initial Requirements](https://github.com/tempus-app/wiki/wiki/Initial-Requirements-&-Key-Stakeholders)
 
-- #### 🏎️ Project Roadmap (Timeline, Deliverables) 
+- #### [🏎️ Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/wiki/wiki/Project-Roadmap) 
 
 - #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 

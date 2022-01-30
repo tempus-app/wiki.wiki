@@ -10,6 +10,7 @@
 | Jan 26th 2022 | ✏️ Planning                  | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-January-26th,-2022)
 | Jan 27th 2022 | 💼 Client                    | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-January-27th,-2022)
 | Jan 28th 2022 | ✅ Checkin                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes,-January-28,-2022)
+| Jan 30th 2022 | ✏️ Planning                     | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-January-30,-2022)
 | Filler        | 🎯 Spring Review + Planning  | 🔗
 
 

@@ -4,9 +4,10 @@
 ## 🔓 Available Resource
 
 A pre-screened individual that is an approved contractor for CAL & Associates, but is not currently assigned to a client project.
-1.1 Contractor - in CAL & Associate’s repository of resources, available to take on a project. The contractor will not have access to an O365 account until they are assigned to a client.
 
-1.2 CAL Partner - a non-billable position, where the resource will work alongside CAL and will not be assigned to client projects. An O365 account is created for them.
+**1.1 Contractor** - in CAL & Associate’s repository of resources, available to take on a project. The contractor will not have access to an O365 account until they are assigned to a client.
+
+**1.2 CAL Partner** - a non-billable position, where the resource will work alongside CAL and will not be assigned to client projects. An O365 account is created for them.
 
 ### 🎯 Goals
 

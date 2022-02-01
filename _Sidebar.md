@@ -9,7 +9,7 @@
 
    - #### [🌵 Team Organization](https://github.com/t06-capstone/wiki/wiki/Team-Organization)
 
-- #### [💼 Key Stakeholders](https://github.com/tempus-app/wiki/wiki/Key-Stakeholders)
+- #### [💼 Key Stakeholders & Goals](https://github.com/tempus-app/wiki/wiki/Key-Stakeholders-and-Goals)
 
 - #### [🏎️ Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/wiki/wiki/Project-Roadmap) 
 

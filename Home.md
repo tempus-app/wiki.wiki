@@ -17,6 +17,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 
+- #### [Initial Requirements](https://app.clickup.com/14220018/v/s/20378750)
 
 ## 💻 Software
 

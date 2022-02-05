@@ -27,7 +27,7 @@ Feb 4th 2022
 ## 🎥 Action Items
 
 1. Georges and Mustafa to convert entities into a formal ER diagram
-2. Add ClickUp feature backlogs into GitHub projects
+2. Add ClickUp feature backlogs into GitHub projects (Ruwani)
 
 
 ## 💭 Decisions

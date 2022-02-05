@@ -15,7 +15,6 @@
 | Feb 1st 2022  | ✏️ Planning - Arch           | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-1,-2022---Arch)
 | Feb 1st 2022  | ✏️ Planning -  CI/CD         | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-2,-2022---CI-CD)
 | Feb 3rd 2022  | ✏️ Planning -  UI/UX         | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-3,-2022---UI--UX)
-
-| Filler        | 🎯 Spring Review + Planning  | 🔗
+| Feb 3rd 2022  | 🎯 Spring Review + Planning  | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-4th-2022)
 
 

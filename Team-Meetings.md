@@ -18,5 +18,4 @@
 | Feb 3rd 2022  | 🎯 Spring Review + Planning  | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-4th-2022)
 | Feb 9th 2022  | ✅ Checkin                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-9th-2022)
 | Feb 10th 2022  | 💼 Client                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-10th,-2022)
-
-
+| Feb 14th 2022  | 🎯 Spring Review + Planning | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes---February-14th-2022)

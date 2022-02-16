@@ -19,6 +19,8 @@
 
 ## 💻 Software
 
+- #### [Conventions](https://github.com/tempus-app/wiki/wiki/General-Conventions)
+
 - #### 🏠 Architecture 
 
 - #### 🎨 Design  

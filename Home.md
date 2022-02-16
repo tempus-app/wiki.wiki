@@ -18,10 +18,11 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 - #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 
 - #### [Initial Requirements](https://sharing.clickup.com/l/h/4-20378750-1/6a8967dd3383d5c)
-- #### [Conventions](https://github.com/tempus-app/wiki/wiki/General-Conventions)
+
 
 ## 💻 Software
 
+- #### [Conventions](https://github.com/tempus-app/wiki/wiki/General-Conventions)
 - #### 🏠 Architecture 
 
 - #### 🎨 Design  

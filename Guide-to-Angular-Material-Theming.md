@@ -1,4 +1,3 @@
-# Guide to Angular Material Theming
 ## Theme
 `Tempus-theme` is a custom Angular Material theme that defines color palettes and typography to be used across components.
 ### Palettes

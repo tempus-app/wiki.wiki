@@ -25,6 +25,6 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 - #### [Conventions](https://github.com/tempus-app/wiki/wiki/General-Conventions)
 - #### 🏠 Architecture 
 
-- #### 🎨 Design  
+- #### [🎨 Design](https://github.com/tempus-app/wiki/wiki/Guide-to-Angular-Material-Theming) 
 
 - #### 🗒️ Documentation

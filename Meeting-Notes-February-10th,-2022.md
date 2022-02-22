@@ -14,7 +14,7 @@ February 10th, 2022 at 6:30 PM
 | Ruwani De Alwis|     ✔      |
 | Georges Chamoun |     ✔      |
 | JK Alam |     ✔      |
-| Amit Chawla |     ✔      |
+| Amit Chawla |          |
 
 ## 🎯 Goals
 - Present requirements (SRS document walkthrough)

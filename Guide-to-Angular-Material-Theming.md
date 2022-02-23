@@ -25,6 +25,16 @@ Notable colors:
 ### Typography
 ![image](https://user-images.githubusercontent.com/43392705/154770699-d27a9acd-816a-434e-9fe4-402ce9095a0d.png)
 
+```
+$tempus-typography: mat.define-typography-config(
+  $headline: $h1,
+  $title: $h2,
+  $subheading-2: $h3,
+  $body-1: $body,
+  $button: $button,
+);
+```
+
 ### Alerts
 An alert theme can be applied to components under the CSS class `.alert-theme`. In order: primary, accent, warn  
 

@@ -25,6 +25,8 @@
 | Feb 23rd 2022  | 🎯 Spring Review + Planning                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-23rd,-2022)
 | Feb 25th 2022  | 🎯 Spring Review + Planning                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-February-25th)
 | Mar 3rd 2022  | 💼 Client                    | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-March-8th,-2022)
+| Mar 7st 2022  | ✏️ Planning - Arch           | [🔗](https://github.com/tempus-app/wiki/wiki/Planning---Arch,-March-7th,-2022)
+
 
 
 

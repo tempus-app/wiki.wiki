@@ -27,8 +27,8 @@
 | Mar 3rd 2022  | 💼 Client                    | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-March-8th,-2022)
 | Mar 7th 2022  | ✏️ Planning - Arch           | [🔗](https://github.com/tempus-app/wiki/wiki/Planning---Arch,-March-7th,-2022)
 | Mar 9th 2022  | ✅ Check-in          | [🔗](https://github.com/tempus-app/wiki/wiki/Check-In-Notes-March-9th,-2022)
-| Mar 10th 2022  | 💼 Client Planning          | [🔗](https://github.com/tempus-app/wiki/wiki/Planning---Arch,-March-7th,-2022)
-| Mar 10th 2022  | 💼 Client          | [🔗](https://github.com/tempus-app/wiki/wiki/Planning---Arch,-March-7th,-2022)
+| Mar 10th 2022  | 💼 Client Planning          | [🔗](https://github.com/tempus-app/wiki/wiki/Client-Planning-Meeting-Notes-March-10h,-2022)
+| Mar 10th 2022  | 💼 Client          | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-March-10th-2022)
 
 
 

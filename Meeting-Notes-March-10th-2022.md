@@ -28,6 +28,14 @@ Onboarding Flow
 Resume
 - All good
 
+To Fix For UI
+- Work experience is sorted by date
+- Add UI For socials
+- Add checkmark if work experience is present place
+
+Other
+- Add microsoft email intergration 
+
 
 Next Week
 - Start requirements gathering for timesheet application

@@ -1,4 +1,3 @@
-# Design System
 The design system consists of all styles and reusable components that is part of the Tempus UI. 
 
 ## Typography

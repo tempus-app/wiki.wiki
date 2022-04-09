@@ -1,4 +1,4 @@
-The design system consists of all styles and reusable components that is part of the Tempus UI. 
+The design system consists of all styles and reusable components that are part of the Tempus UI. 
 
 ## Typography
 ![image](https://user-images.githubusercontent.com/43392705/162583886-eca546f9-227a-4543-b8cd-0585213f05d5.png)

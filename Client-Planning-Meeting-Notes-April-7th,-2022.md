@@ -25,8 +25,11 @@ April 7th 2022
 - For handoff mid/end of May:
    - Add project/client assignment through modal
    - Fix major bugs
+   - Deployment
 
 ## 🎥 Action Items
-
+- Add missing documentation
+- Record bugs across app
 
 ## 💭 Decisions
+- Evaluation of resume parsers will be done in the summer, before presenting our findings to CAL

@@ -26,4 +26,4 @@ Gifs must be labelled by their search query before being posted. It will follow 
 `[gif-query]`
 
 
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Alt Text](https://user-images.githubusercontent.com/37590511/163279863-21b8b30b-e70d-4c9f-8d5f-c9a00107d862.png)

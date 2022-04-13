@@ -19,3 +19,11 @@ Branches names will follow the following convention:
 ## Issue
 Issues will follow the following convention: 
 `[feature/chore/bug]-[api/frontend]/description-of-task`
+
+## GIFs
+Gifs must be labelled by their search query before being posted. It will follow the following convention:
+
+`[gif-query]`
+
+
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)

@@ -1,0 +1,11 @@
+To-do
+
+View creation
+- Manage Projects view - Resource
+- Pending approvals view - BO
+- My Views - Resource
+
+Refining views
+- Manage resource view - filtering, searching
+- 
+

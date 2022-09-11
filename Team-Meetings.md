@@ -36,5 +36,9 @@
 | April 1st 2022  | ✅ Check-in                   | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-April-1,-2022)
 | April 7th 2022  | 💼 Client Planning                  | [🔗](https://github.com/tempus-app/wiki/wiki/Client-Planning-Meeting-Notes-April-7th,-2022)
 
+Fall 2022
+| Date          | Type                      |  Notes   |
+| --------------|----------------------------- | ---------|
+| Sept 11th 2022 | ⚙️ Organization              | [🔗](https://github.com/tempus-app/wiki/wiki/Planning-Meeting-Notes-Sept-11th,-2022)
 
 

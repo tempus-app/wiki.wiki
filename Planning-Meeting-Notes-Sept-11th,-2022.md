@@ -11,6 +11,7 @@
 8. Project creation - BO
 9. Save resume to postgres as blob 
 10. Manage resource view - filtering, searching
+11. Mass resume download 
 
 ## Tasks
 

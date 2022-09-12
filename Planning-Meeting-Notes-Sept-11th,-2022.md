@@ -9,3 +9,5 @@ Refining views
 - Manage resource view - filtering, searching
 
 O365 Integration
+
+Account creation for Business Owners

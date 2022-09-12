@@ -9,7 +9,8 @@
 6. Pending approvals view - BO
 7. My Views - Resource
 8. Project creation - BO
-9. Manage resource view - filtering, searching
+9. Save resume to postgres as blob 
+10. Manage resource view - filtering, searching
 
 ## Tasks
 

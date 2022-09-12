@@ -7,3 +7,5 @@ View creation
 
 Refining views
 - Manage resource view - filtering, searching
+
+O365 Integration

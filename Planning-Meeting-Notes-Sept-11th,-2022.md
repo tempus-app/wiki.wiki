@@ -1,4 +1,15 @@
-To-do
+# To-do
+
+## Priority of Tasks
+1. Bugs
+2. Testing
+3. Deployment 
+4. Account creation for Business Owners
+5. Manage Projects view - Resource
+6. Pending approvals view - BO
+7. My Views - Resource
+8. Project creation - BO
+9. Manage resource view - filtering, searching
 
 View creation
 - Manage Projects view - Resource

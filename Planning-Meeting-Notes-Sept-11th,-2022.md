@@ -11,6 +11,8 @@
 8. Project creation - BO
 9. Manage resource view - filtering, searching
 
+## Tasks
+
 View creation
 - Manage Projects view - Resource
 - Pending approvals view - BO

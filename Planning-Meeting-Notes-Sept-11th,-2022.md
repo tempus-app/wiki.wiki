@@ -11,3 +11,5 @@ Refining views
 O365 Integration
 
 Account creation for Business Owners
+- Form for new user
+- Reset password

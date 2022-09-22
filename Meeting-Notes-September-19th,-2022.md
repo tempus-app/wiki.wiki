@@ -19,7 +19,7 @@ September 19th, 2022 at 12:30 PM
 - Review remaining features
 
 ## 📓 Discussion Topics
-- Create and revise roadmap for Sept. - Dec.
+- Create and revise [roadmap](https://docs.google.com/spreadsheets/d/1KMo8OYohnQjYRqxFNJxQ3OPa_rz4jJEb9QuvDRwH1B4/edit#gid=0) for Sept. - Dec.
   - General overview of remaining sprints.
 - Review and prioritize remaining features
 

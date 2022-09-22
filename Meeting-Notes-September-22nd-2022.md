@@ -26,8 +26,14 @@ March 10th, 2022 at 5:30 PM
 
 ## 📓 Notes from Meeting (Discussion)
 * Create a project page
+  * Assign a client representative, project manager
+  * Current Replicon assignment: 
+![image](https://user-images.githubusercontent.com/43392705/191870174-cf3dc41b-e1ed-4a35-86cc-cb370a6c8b62.png)
 * Create a very basic resume parser 
+* text editor for bullet point formatting
 
 Next Week
 - Specifics about azure account
 - Talk about O365 Integration 
+- More about project creation/assignment
+- Business Owner account creation

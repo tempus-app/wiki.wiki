@@ -1,5 +1,5 @@
 ## 🗓️ Date
-March 10th, 2022 at 5:30 PM
+September 29th, 2022 at 5:30 PM
 ## ⏰ Duration
 45 minutes
 

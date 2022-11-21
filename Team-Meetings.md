@@ -48,8 +48,8 @@ Fall 2022
 | Oct 17th 2022 | ✏️ Planning    | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-October-17th,-2022)
 | Oct 31st 2022 | 🎯 Spring Review + Planning       | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-September-29th-2022)
 | Nov 3rd 2022 | 💼 Client      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-3)
-| Nov 11th 2022 | 🎯 Spring Review + Planning      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-October-17th,-2022)
 | Nov 10th 2022 | 💼 Client      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-10)
+| Nov 11th 2022 | 🎯 Spring Review + Planning      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-October-17th,-2022)
 | Nov 17th 2022 | 💼 Client      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-17th)
 | Nov 21st 2022 | 🎯 Spring Review + Planning     | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-21,-2022)
 

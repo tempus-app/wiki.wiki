@@ -51,4 +51,5 @@ Fall 2022
 | Nov 11th 2022 | 🎯 Spring Review + Planning      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-October-17th,-2022)
 | Nov 10th 2022 | 💼 Client      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-10)
 | Nov 17th 2022 | 💼 Client      | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-17th)
+| Nov 21st 2022 | 🎯 Spring Review + Planning     | [🔗](https://github.com/tempus-app/wiki/wiki/Meeting-Notes-November-21,-2022)
 
